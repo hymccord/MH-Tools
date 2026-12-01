@@ -1,47 +1,47 @@
 "Location","Phase","Cheese","Charm","Attraction Rate","Mouse","Sample Size"
-"Moussu Picchu","-","Glowing Gruyere","-","29.46%","Rainwater Purifier",78355
-"Moussu Picchu","-","Glowing Gruyere","-","28.08%","Breeze Borrower",78355
-"Moussu Picchu","-","Glowing Gruyere","-","16.46%","Cloud Collector",78355
-"Moussu Picchu","-","Glowing Gruyere","-","16.36%","Windy Farmer",78355
-"Moussu Picchu","-","Glowing Gruyere","-","9.63%","Homeopathic Apothecary",78355
-"Moussu Picchu","-","SB+","-","24.67%","Windy Farmer",17381
-"Moussu Picchu","-","SB+","-","24.31%","Cloud Collector",17381
-"Moussu Picchu","-","SB+","-","17.06%","Breeze Borrower",17381
-"Moussu Picchu","-","SB+","-","16.97%","Rainwater Purifier",17381
-"Moussu Picchu","-","SB+","-","7.81%","Nightshade Maiden",17381
-"Moussu Picchu","-","SB+","-","6.50%","Nightshade Flower Girl",17381
-"Moussu Picchu","-","SB+","-","2.69%","Spore Salesman",17381
-"Moussu Picchu","-","Gouda","-","22.08%","Cloud Collector",129170
-"Moussu Picchu","-","Gouda","-","22.06%","Windy Farmer",129170
-"Moussu Picchu","-","Gouda","-","15.79%","Spore Salesman",129170
-"Moussu Picchu","-","Gouda","-","14.75%","Nightshade Flower Girl",129170
-"Moussu Picchu","-","Gouda","-","12.69%","Breeze Borrower",129170
-"Moussu Picchu","-","Gouda","-","12.63%","Rainwater Purifier",129170
-"Moussu Picchu","-","Brie","-","22.58%","Cloud Collector",3193
-"Moussu Picchu","-","Brie","-","21.39%","Windy Farmer",3193
-"Moussu Picchu","-","Brie","-","15.38%","Spore Salesman",3193
-"Moussu Picchu","-","Brie","-","14.22%","Rainwater Purifier",3193
-"Moussu Picchu","-","Brie","-","14.03%","Nightshade Flower Girl",3193
-"Moussu Picchu","-","Brie","-","12.40%","Breeze Borrower",3193
-"Moussu Picchu","Rain low","Rainy","-","59.45%","Rain Wallower",14642
-"Moussu Picchu","Rain low","Rainy","-","40.55%","Rain Collector",14642
-"Moussu Picchu","Rain medium","Rainy","-","58.11%","Rain Summoner",32847
-"Moussu Picchu","Rain medium","Rainy","-","41.89%","Monsoon Maker",32847
-"Moussu Picchu","Rain high","Rainy","-","59.17%","Monsoon Maker",85740
-"Moussu Picchu","Rain high","Rainy","-","40.83%","Rainmancer",85740
-"Moussu Picchu","Rain max","Rainy","-","100.00%","Rainmancer",65937
-"Moussu Picchu","Wind low","Windy","-","60.24%","Wind Watcher",15058
-"Moussu Picchu","Wind low","Windy","-","39.76%","Charming Chimer",15058
-"Moussu Picchu","Wind medium","Windy","-","57.51%","Fluttering Flutist",34002
-"Moussu Picchu","Wind medium","Windy","-","42.49%","Cycloness",34002
-"Moussu Picchu","Wind high","Windy","-","59.17%","Cycloness",93731
-"Moussu Picchu","Wind high","Windy","-","40.83%","Wind Warrior",93731
-"Moussu Picchu","Wind max","Windy","-","100.00%","Wind Warrior",64835
-"Moussu Picchu","Storm low","Dragonvine","-","61.17%","Thunder Strike",3304
-"Moussu Picchu","Storm low","Dragonvine","-","38.83%","Violet Stormchild",3304
-"Moussu Picchu","Storm medium","Dragonvine","-","57.67%","Thunderlord",22771
-"Moussu Picchu","Storm medium","Dragonvine","-","42.33%","Thundering Watcher",22771
-"Moussu Picchu","Storm high","Dragonvine","-","59.84%","Thundering Watcher",63978
-"Moussu Picchu","Storm high","Dragonvine","-","35.30%","Ful'Mina the Mountain Queen",63978
-"Moussu Picchu","Storm high","Dragonvine","-","4.86%","Dragoon",63978
-"Moussu Picchu","Storm max","Dragonvine","-","100.00%","Ful'Mina the Mountain Queen",455334
+"Moussu Picchu","-","Glowing Gruyere","-","29.44%","Rainwater Purifier",78835
+"Moussu Picchu","-","Glowing Gruyere","-","28.10%","Breeze Borrower",78835
+"Moussu Picchu","-","Glowing Gruyere","-","16.47%","Cloud Collector",78835
+"Moussu Picchu","-","Glowing Gruyere","-","16.37%","Windy Farmer",78835
+"Moussu Picchu","-","Glowing Gruyere","-","9.62%","Homeopathic Apothecary",78835
+"Moussu Picchu","-","SB+","-","24.69%","Windy Farmer",17449
+"Moussu Picchu","-","SB+","-","24.28%","Cloud Collector",17449
+"Moussu Picchu","-","SB+","-","17.08%","Breeze Borrower",17449
+"Moussu Picchu","-","SB+","-","16.96%","Rainwater Purifier",17449
+"Moussu Picchu","-","SB+","-","7.81%","Nightshade Maiden",17449
+"Moussu Picchu","-","SB+","-","6.49%","Nightshade Flower Girl",17449
+"Moussu Picchu","-","SB+","-","2.69%","Spore Salesman",17449
+"Moussu Picchu","-","Gouda","-","22.07%","Windy Farmer",130721
+"Moussu Picchu","-","Gouda","-","22.07%","Cloud Collector",130721
+"Moussu Picchu","-","Gouda","-","15.78%","Spore Salesman",130721
+"Moussu Picchu","-","Gouda","-","14.75%","Nightshade Flower Girl",130721
+"Moussu Picchu","-","Gouda","-","12.68%","Breeze Borrower",130721
+"Moussu Picchu","-","Gouda","-","12.64%","Rainwater Purifier",130721
+"Moussu Picchu","-","Brie","-","22.61%","Cloud Collector",3207
+"Moussu Picchu","-","Brie","-","21.42%","Windy Farmer",3207
+"Moussu Picchu","-","Brie","-","15.34%","Spore Salesman",3207
+"Moussu Picchu","-","Brie","-","14.19%","Rainwater Purifier",3207
+"Moussu Picchu","-","Brie","-","14.09%","Nightshade Flower Girl",3207
+"Moussu Picchu","-","Brie","-","12.35%","Breeze Borrower",3207
+"Moussu Picchu","Rain low","Rainy","-","59.49%","Rain Wallower",14807
+"Moussu Picchu","Rain low","Rainy","-","40.51%","Rain Collector",14807
+"Moussu Picchu","Rain medium","Rainy","-","58.14%","Rain Summoner",33213
+"Moussu Picchu","Rain medium","Rainy","-","41.86%","Monsoon Maker",33213
+"Moussu Picchu","Rain high","Rainy","-","59.20%","Monsoon Maker",86236
+"Moussu Picchu","Rain high","Rainy","-","40.80%","Rainmancer",86236
+"Moussu Picchu","Rain max","Rainy","-","100.00%","Rainmancer",66433
+"Moussu Picchu","Wind low","Windy","-","60.25%","Wind Watcher",15188
+"Moussu Picchu","Wind low","Windy","-","39.75%","Charming Chimer",15188
+"Moussu Picchu","Wind medium","Windy","-","57.55%","Fluttering Flutist",34429
+"Moussu Picchu","Wind medium","Windy","-","42.45%","Cycloness",34429
+"Moussu Picchu","Wind high","Windy","-","59.21%","Cycloness",94337
+"Moussu Picchu","Wind high","Windy","-","40.79%","Wind Warrior",94337
+"Moussu Picchu","Wind max","Windy","-","100.00%","Wind Warrior",65420
+"Moussu Picchu","Storm low","Dragonvine","-","61.30%","Thunder Strike",3413
+"Moussu Picchu","Storm low","Dragonvine","-","38.70%","Violet Stormchild",3413
+"Moussu Picchu","Storm medium","Dragonvine","-","57.63%","Thunderlord",22961
+"Moussu Picchu","Storm medium","Dragonvine","-","42.37%","Thundering Watcher",22961
+"Moussu Picchu","Storm high","Dragonvine","-","59.84%","Thundering Watcher",64990
+"Moussu Picchu","Storm high","Dragonvine","-","35.30%","Ful'Mina the Mountain Queen",64990
+"Moussu Picchu","Storm high","Dragonvine","-","4.85%","Dragoon",64990
+"Moussu Picchu","Storm max","Dragonvine","-","100.00%","Ful'Mina the Mountain Queen",458168

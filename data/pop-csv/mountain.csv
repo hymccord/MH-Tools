@@ -1,84 +1,84 @@
 "Location","Phase","Cheese","Charm","Attraction Rate","Mouse","Sample Size"
-"Mountain","-","Cheddar","-","19.52%","Frozen",1721
-"Mountain","-","Cheddar","-","18.83%","Brown",1721
-"Mountain","-","Cheddar","-","18.42%","White",1721
-"Mountain","-","Cheddar","-","17.95%","Granite",1721
-"Mountain","-","Cheddar","-","17.26%","Grey",1721
-"Mountain","-","Cheddar","-","8.02%","Dwarf",1721
-"Mountain","-","White Cheddar","-","46.06%","Frozen",2879
-"Mountain","-","White Cheddar","-","36.54%","Granite",2879
-"Mountain","-","White Cheddar","-","17.40%","Dwarf",2879
-"Mountain","-","Marble","-","17.24%","Granite",174
-"Mountain","-","Marble","-","17.24%","Frozen",174
-"Mountain","-","Marble","-","14.37%","Dwarf",174
-"Mountain","-","Marble","-","11.49%","White",174
-"Mountain","-","Marble","-","10.92%","Bionic",174
-"Mountain","-","Marble","-","9.20%","Brown",174
-"Mountain","-","Marble","-","7.47%","Gold",174
-"Mountain","-","Marble","-","6.90%","Diamond",174
-"Mountain","-","Marble","-","5.17%","Grey",174
-"Mountain","-","Swiss","-","25.35%","Dwarf",564
-"Mountain","-","Swiss","-","17.20%","Steel",564
-"Mountain","-","Swiss","-","12.41%","Bionic",564
-"Mountain","-","Swiss","-","9.04%","Frozen",564
-"Mountain","-","Swiss","-","7.62%","Ninja",564
-"Mountain","-","Swiss","-","6.21%","Gold",564
-"Mountain","-","Swiss","-","6.03%","Diamond",564
-"Mountain","-","Swiss","-","5.14%","Zombie",564
-"Mountain","-","Swiss","-","4.61%","White",564
-"Mountain","-","Swiss","-","3.55%","Brown",564
-"Mountain","-","Swiss","-","2.84%","Grey",564
-"Mountain","-","Brie","-","18.21%","Flying",4608
-"Mountain","-","Brie","-","15.60%","Steel",4608
-"Mountain","-","Brie","-","15.17%","Bionic",4608
-"Mountain","-","Brie","-","15.02%","Diamond",4608
-"Mountain","-","Brie","-","12.41%","Ninja",4608
-"Mountain","-","Brie","-","11.37%","Gold",4608
-"Mountain","-","Brie","-","7.79%","Frozen",4608
-"Mountain","-","Brie","-","4.43%","Zombie",4608
-"Mountain","-","Brie","Prospector's","20.60%","Diamond",403
-"Mountain","-","Brie","Prospector's","16.13%","Flying",403
-"Mountain","-","Brie","Prospector's","15.38%","Steel",403
-"Mountain","-","Brie","Prospector's","15.14%","Gold",403
-"Mountain","-","Brie","Prospector's","11.91%","Bionic",403
-"Mountain","-","Brie","Prospector's","11.41%","Ninja",403
-"Mountain","-","Brie","Prospector's","6.70%","Frozen",403
-"Mountain","-","Brie","Prospector's","2.73%","Zombie",403
-"Mountain","-","Gouda","-","18.80%","Flying",3043
-"Mountain","-","Gouda","-","16.23%","Diamond",3043
-"Mountain","-","Gouda","-","15.91%","Gold",3043
-"Mountain","-","Gouda","-","15.08%","Steel",3043
-"Mountain","-","Gouda","-","14.85%","Bionic",3043
-"Mountain","-","Gouda","-","12.95%","Ninja",3043
-"Mountain","-","Gouda","-","6.18%","Zombie",3043
-"Mountain","-","Gouda","Prospector's","18.77%","Flying",991
-"Mountain","-","Gouda","Prospector's","16.85%","Diamond",991
-"Mountain","-","Gouda","Prospector's","15.34%","Bionic",991
-"Mountain","-","Gouda","Prospector's","14.83%","Gold",991
-"Mountain","-","Gouda","Prospector's","14.73%","Steel",991
-"Mountain","-","Gouda","Prospector's","12.92%","Ninja",991
-"Mountain","-","Gouda","Prospector's","6.56%","Zombie",991
-"Mountain","-","SB+","-","19.63%","Flying",12972
-"Mountain","-","SB+","-","15.02%","Pebble",12972
-"Mountain","-","SB+","-","13.58%","Silvertail",12972
-"Mountain","-","SB+","-","12.95%","Fog",12972
-"Mountain","-","SB+","-","11.31%","Frosty Snow",12972
-"Mountain","-","SB+","-","10.75%","Gold",12972
-"Mountain","-","SB+","-","6.83%","Diamond",12972
-"Mountain","-","SB+","-","6.08%","Ninja",12972
-"Mountain","-","SB+","-","2.84%","Zombie",12972
-"Mountain","-","SB+","-","1.00%","Black Widow",12972
-"Mountain","-","SB+","Prospector's","17.90%","Silvertail",1028
-"Mountain","-","SB+","Prospector's","16.15%","Flying",1028
-"Mountain","-","SB+","Prospector's","15.86%","Gold",1028
-"Mountain","-","SB+","Prospector's","14.49%","Diamond",1028
-"Mountain","-","SB+","Prospector's","10.70%","Pebble",1028
-"Mountain","-","SB+","Prospector's","9.63%","Fog",1028
-"Mountain","-","SB+","Prospector's","8.46%","Frosty Snow",1028
-"Mountain","-","SB+","Prospector's","3.79%","Ninja",1028
-"Mountain","-","SB+","Prospector's","2.24%","Zombie",1028
-"Mountain","-","SB+","Prospector's","0.78%","Black Widow",1028
-"Mountain","-","Chedd-Ore","-","35.59%","Craggy Ore",21643
-"Mountain","-","Chedd-Ore","-","34.57%","Slope Swimmer",21643
-"Mountain","-","Chedd-Ore","-","29.84%","Mountain",21643
-"Mountain","-","Abominable Asiago","-","100.00%","Abominable Snow",3213
+"Mountain","-","Cheddar","-","19.25%","Frozen",1787
+"Mountain","-","Cheddar","-","18.80%","Brown",1787
+"Mountain","-","Cheddar","-","18.30%","White",1787
+"Mountain","-","Cheddar","-","17.91%","Granite",1787
+"Mountain","-","Cheddar","-","17.52%","Grey",1787
+"Mountain","-","Cheddar","-","8.23%","Dwarf",1787
+"Mountain","-","White Cheddar","-","46.41%","Frozen",2952
+"Mountain","-","White Cheddar","-","36.25%","Granite",2952
+"Mountain","-","White Cheddar","-","17.34%","Dwarf",2952
+"Mountain","-","Marble","-","17.32%","Granite",179
+"Mountain","-","Marble","-","16.76%","Frozen",179
+"Mountain","-","Marble","-","14.53%","Dwarf",179
+"Mountain","-","Marble","-","11.17%","White",179
+"Mountain","-","Marble","-","11.17%","Bionic",179
+"Mountain","-","Marble","-","8.94%","Brown",179
+"Mountain","-","Marble","-","7.82%","Gold",179
+"Mountain","-","Marble","-","7.26%","Diamond",179
+"Mountain","-","Marble","-","5.03%","Grey",179
+"Mountain","-","Swiss","-","25.39%","Dwarf",575
+"Mountain","-","Swiss","-","17.39%","Steel",575
+"Mountain","-","Swiss","-","12.52%","Bionic",575
+"Mountain","-","Swiss","-","8.87%","Frozen",575
+"Mountain","-","Swiss","-","7.65%","Ninja",575
+"Mountain","-","Swiss","-","6.09%","Gold",575
+"Mountain","-","Swiss","-","5.91%","Diamond",575
+"Mountain","-","Swiss","-","5.04%","Zombie",575
+"Mountain","-","Swiss","-","4.87%","White",575
+"Mountain","-","Swiss","-","3.48%","Brown",575
+"Mountain","-","Swiss","-","2.78%","Grey",575
+"Mountain","-","Brie","-","18.13%","Flying",4754
+"Mountain","-","Brie","-","15.65%","Steel",4754
+"Mountain","-","Brie","-","15.04%","Diamond",4754
+"Mountain","-","Brie","-","14.98%","Bionic",4754
+"Mountain","-","Brie","-","12.37%","Ninja",4754
+"Mountain","-","Brie","-","11.57%","Gold",4754
+"Mountain","-","Brie","-","7.87%","Frozen",4754
+"Mountain","-","Brie","-","4.40%","Zombie",4754
+"Mountain","-","Brie","Prospector's","20.29%","Diamond",414
+"Mountain","-","Brie","Prospector's","16.67%","Flying",414
+"Mountain","-","Brie","Prospector's","15.22%","Steel",414
+"Mountain","-","Brie","Prospector's","14.73%","Gold",414
+"Mountain","-","Brie","Prospector's","11.59%","Bionic",414
+"Mountain","-","Brie","Prospector's","11.35%","Ninja",414
+"Mountain","-","Brie","Prospector's","6.76%","Frozen",414
+"Mountain","-","Brie","Prospector's","3.38%","Zombie",414
+"Mountain","-","Gouda","-","18.85%","Flying",3072
+"Mountain","-","Gouda","-","16.28%","Diamond",3072
+"Mountain","-","Gouda","-","15.89%","Gold",3072
+"Mountain","-","Gouda","-","15.07%","Steel",3072
+"Mountain","-","Gouda","-","14.81%","Bionic",3072
+"Mountain","-","Gouda","-","12.92%","Ninja",3072
+"Mountain","-","Gouda","-","6.18%","Zombie",3072
+"Mountain","-","Gouda","Prospector's","18.60%","Flying",1000
+"Mountain","-","Gouda","Prospector's","16.90%","Diamond",1000
+"Mountain","-","Gouda","Prospector's","15.30%","Bionic",1000
+"Mountain","-","Gouda","Prospector's","14.80%","Gold",1000
+"Mountain","-","Gouda","Prospector's","14.70%","Steel",1000
+"Mountain","-","Gouda","Prospector's","13.10%","Ninja",1000
+"Mountain","-","Gouda","Prospector's","6.60%","Zombie",1000
+"Mountain","-","SB+","-","19.67%","Flying",13278
+"Mountain","-","SB+","-","15.04%","Pebble",13278
+"Mountain","-","SB+","-","13.60%","Silvertail",13278
+"Mountain","-","SB+","-","12.86%","Fog",13278
+"Mountain","-","SB+","-","11.32%","Frosty Snow",13278
+"Mountain","-","SB+","-","10.70%","Gold",13278
+"Mountain","-","SB+","-","6.88%","Diamond",13278
+"Mountain","-","SB+","-","6.09%","Ninja",13278
+"Mountain","-","SB+","-","2.84%","Zombie",13278
+"Mountain","-","SB+","-","0.99%","Black Widow",13278
+"Mountain","-","SB+","Prospector's","18.16%","Silvertail",1046
+"Mountain","-","SB+","Prospector's","16.16%","Flying",1046
+"Mountain","-","SB+","Prospector's","15.87%","Gold",1046
+"Mountain","-","SB+","Prospector's","14.44%","Diamond",1046
+"Mountain","-","SB+","Prospector's","10.61%","Pebble",1046
+"Mountain","-","SB+","Prospector's","9.66%","Fog",1046
+"Mountain","-","SB+","Prospector's","8.32%","Frosty Snow",1046
+"Mountain","-","SB+","Prospector's","3.73%","Ninja",1046
+"Mountain","-","SB+","Prospector's","2.29%","Zombie",1046
+"Mountain","-","SB+","Prospector's","0.76%","Black Widow",1046
+"Mountain","-","Chedd-Ore","-","35.64%","Craggy Ore",21988
+"Mountain","-","Chedd-Ore","-","34.52%","Slope Swimmer",21988
+"Mountain","-","Chedd-Ore","-","29.84%","Mountain",21988
+"Mountain","-","Abominable Asiago","-","100.00%","Abominable Snow",3326
