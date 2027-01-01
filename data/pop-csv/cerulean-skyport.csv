@@ -1,158 +1,160 @@
 "Location","Phase","Cheese","Charm","Attraction Rate","Mouse","Sample Size"
-"Cerulean Skyport","Docked","Brie/Gouda","-","45.40%","Port Pillager",4513
-"Cerulean Skyport","Docked","Brie/Gouda","-","39.44%","Amateur Knife Juggler",4513
-"Cerulean Skyport","Docked","Brie/Gouda","-","15.16%","Treacherous Dock Lurker",4513
-"Cerulean Skyport","Docked","ESB+","-","43.40%","Amateur Knife Juggler",53
-"Cerulean Skyport","Docked","ESB+","-","41.51%","Port Pillager",53
-"Cerulean Skyport","Docked","ESB+","-","15.09%","Treacherous Dock Lurker",53
-"Cerulean Skyport","Docked","SB+","-","51.86%","Treacherous Dock Lurker",916
-"Cerulean Skyport","Docked","SB+","-","25.44%","Amateur Knife Juggler",916
-"Cerulean Skyport","Docked","SB+","-","22.71%","Port Pillager",916
-"Cerulean Skyport","Docked","Sky Pirate Swiss","-","35.71%","Stubby Scrap Scavenger",5506
-"Cerulean Skyport","Docked","Sky Pirate Swiss","-","34.42%","Sly Skulking Scrapper",5506
-"Cerulean Skyport","Docked","Sky Pirate Swiss","-","29.88%","Hefty Hulking Hauler",5506
-"Cerulean Skyport","Docked","Sky Raider Romano","-","32.22%","Sly Skulking Scrapper",360
-"Cerulean Skyport","Docked","Sky Raider Romano","-","27.78%","Stubby Scrap Scavenger",360
-"Cerulean Skyport","Docked","Sky Raider Romano","-","24.72%","Hefty Hulking Hauler",360
-"Cerulean Skyport","Docked","Sky Raider Romano","-","15.28%","Quarrelsome Quartermaster",360
-"Cerulean Skyport","Docked","Aurora Bocconcini","-","100.00%","Cluttergrin the Commodore of Curiosities",522
-"Cerulean Skyport","Shipping - Atmo","Sky Pirate Swiss","-","36.00%","Careless Canister Rider",7325
-"Cerulean Skyport","Shipping - Atmo","Sky Pirate Swiss","-","34.81%","Covetous Canister Thief",7325
-"Cerulean Skyport","Shipping - Atmo","Sky Pirate Swiss","-","29.19%","Colossal Canister Collector",7325
-"Cerulean Skyport","Shipping - Atmo","Sky Raider Romano","-","29.98%","Covetous Canister Thief",924
-"Cerulean Skyport","Shipping - Atmo","Sky Raider Romano","-","29.00%","Colossal Canister Collector",924
-"Cerulean Skyport","Shipping - Atmo","Sky Raider Romano","-","21.10%","Careless Canister Rider",924
-"Cerulean Skyport","Shipping - Atmo","Sky Raider Romano","-","19.91%","Quarrelsome Quartermaster",924
-"Cerulean Skyport","Shipping - Atmo","Aurora Bocconcini","-","100.00%","Slipstream the Virtuoso of Vapours",837
-"Cerulean Skyport","Shipping - Mining","Sky Pirate Swiss","-","35.21%","Swift Stone Snatcher",7189
-"Cerulean Skyport","Shipping - Mining","Sky Pirate Swiss","-","34.02%","Greedy Stone Grappler",7189
-"Cerulean Skyport","Shipping - Mining","Sky Pirate Swiss","-","30.77%","Boulder and Pebble",7189
-"Cerulean Skyport","Shipping - Mining","Sky Raider Romano","-","29.84%","Greedy Stone Grappler",1478
-"Cerulean Skyport","Shipping - Mining","Sky Raider Romano","-","29.09%","Boulder and Pebble",1478
-"Cerulean Skyport","Shipping - Mining","Sky Raider Romano","-","20.84%","Quarrelsome Quartermaster",1478
-"Cerulean Skyport","Shipping - Mining","Sky Raider Romano","-","20.23%","Swift Stone Snatcher",1478
-"Cerulean Skyport","Shipping - Mining","Aurora Bocconcini","-","100.00%","Craggerclaw the Magnate of Minerals",1067
-"Cerulean Skyport","Shipping - Spice","Sky Pirate Swiss","-","35.44%","Acrobatic Aurora Bandit",5807
-"Cerulean Skyport","Shipping - Spice","Sky Pirate Swiss","-","34.80%","Arrogant Aurora Connoisseur",5807
-"Cerulean Skyport","Shipping - Spice","Sky Pirate Swiss","-","29.76%","Audacious Aurora Embezzler",5807
-"Cerulean Skyport","Shipping - Spice","Sky Raider Romano","-","30.46%","Audacious Aurora Embezzler",2991
-"Cerulean Skyport","Shipping - Spice","Sky Raider Romano","-","29.05%","Acrobatic Aurora Bandit",2991
-"Cerulean Skyport","Shipping - Spice","Sky Raider Romano","-","20.76%","Arrogant Aurora Connoisseur",2991
-"Cerulean Skyport","Shipping - Spice","Sky Raider Romano","-","19.73%","Quarrelsome Quartermaster",2991
-"Cerulean Skyport","Shipping - Spice","Aurora Bocconcini","-","100.00%","Shimmerdread the Sovereign of Spice",3948
-"Cerulean Skyport","Intercepting - Tribal Isles","Sky Pirate Swiss","-","50.00%","Captain Crook",4
-"Cerulean Skyport","Intercepting - Tribal Isles","Sky Pirate Swiss","-","25.00%","Trailblazer",4
-"Cerulean Skyport","Intercepting - Tribal Isles","Sky Pirate Swiss","-","25.00%","Healer",4
-"Cerulean Skyport","Intercepting - Tribal Isles","Aurora Bocconcini","-","59.28%","Captain Crook",167
-"Cerulean Skyport","Intercepting - Tribal Isles","Aurora Bocconcini","-","14.97%","Pathfinder",167
-"Cerulean Skyport","Intercepting - Tribal Isles","Aurora Bocconcini","-","14.37%","Wordsmith",167
-"Cerulean Skyport","Intercepting - Tribal Isles","Aurora Bocconcini","-","11.38%","Taleweaver",167
-"Cerulean Skyport","Intercepting - Fiery Warpath","Sky Pirate Swiss","-","36.36%","Desert Archer",33
-"Cerulean Skyport","Intercepting - Fiery Warpath","Sky Pirate Swiss","-","18.18%","Desert Soldier",33
-"Cerulean Skyport","Intercepting - Fiery Warpath","Sky Pirate Swiss","-","15.15%","Vanguard",33
-"Cerulean Skyport","Intercepting - Fiery Warpath","Sky Pirate Swiss","-","9.09%","Sentinel",33
-"Cerulean Skyport","Intercepting - Fiery Warpath","Sky Pirate Swiss","-","9.09%","Captain Crook",33
-"Cerulean Skyport","Intercepting - Fiery Warpath","Sky Pirate Swiss","-","6.06%","Flame Warrior",33
-"Cerulean Skyport","Intercepting - Fiery Warpath","Sky Pirate Swiss","-","6.06%","Flame Archer",33
-"Cerulean Skyport","Intercepting - Fiery Warpath","Sky Raider Romano","-","22.22%","Sentinel",27
-"Cerulean Skyport","Intercepting - Fiery Warpath","Sky Raider Romano","-","18.52%","Desert Archer",27
-"Cerulean Skyport","Intercepting - Fiery Warpath","Sky Raider Romano","-","18.52%","Vanguard",27
-"Cerulean Skyport","Intercepting - Fiery Warpath","Sky Raider Romano","-","14.81%","Flame Archer",27
-"Cerulean Skyport","Intercepting - Fiery Warpath","Sky Raider Romano","-","11.11%","Captain Crook",27
-"Cerulean Skyport","Intercepting - Fiery Warpath","Sky Raider Romano","-","11.11%","Flame Warrior",27
-"Cerulean Skyport","Intercepting - Fiery Warpath","Sky Raider Romano","-","3.70%","Desert Soldier",27
-"Cerulean Skyport","Intercepting - Fiery Warpath","Aurora Bocconcini","-","64.44%","Captain Crook",793
-"Cerulean Skyport","Intercepting - Fiery Warpath","Aurora Bocconcini","-","13.62%","Crimson Ranger",793
-"Cerulean Skyport","Intercepting - Fiery Warpath","Aurora Bocconcini","-","11.35%","Crimson Watch",793
-"Cerulean Skyport","Intercepting - Fiery Warpath","Aurora Bocconcini","-","10.59%","Crimson Titan",793
-"Cerulean Skyport","Intercepting - Living Garden","Sky Pirate Swiss","-","33.33%","Bark",24
-"Cerulean Skyport","Intercepting - Living Garden","Sky Pirate Swiss","-","25.00%","Thistle",24
-"Cerulean Skyport","Intercepting - Living Garden","Sky Pirate Swiss","-","12.50%","Captain Crook",24
-"Cerulean Skyport","Intercepting - Living Garden","Sky Pirate Swiss","-","8.33%","Shroom",24
-"Cerulean Skyport","Intercepting - Living Garden","Sky Pirate Swiss","-","8.33%","Calalilly",24
-"Cerulean Skyport","Intercepting - Living Garden","Sky Pirate Swiss","-","8.33%","Strawberry Hotcakes",24
-"Cerulean Skyport","Intercepting - Living Garden","Sky Pirate Swiss","-","4.17%","Camoflower",24
-"Cerulean Skyport","Intercepting - Living Garden","Sky Raider Romano","-","33.33%","Shroom",15
-"Cerulean Skyport","Intercepting - Living Garden","Sky Raider Romano","-","20.00%","Camoflower",15
-"Cerulean Skyport","Intercepting - Living Garden","Sky Raider Romano","-","13.33%","Strawberry Hotcakes",15
-"Cerulean Skyport","Intercepting - Living Garden","Sky Raider Romano","-","13.33%","Captain Crook",15
-"Cerulean Skyport","Intercepting - Living Garden","Sky Raider Romano","-","6.67%","Thistle",15
-"Cerulean Skyport","Intercepting - Living Garden","Sky Raider Romano","-","6.67%","Calalilly",15
-"Cerulean Skyport","Intercepting - Living Garden","Sky Raider Romano","-","6.67%","Bark",15
-"Cerulean Skyport","Intercepting - Living Garden","Aurora Bocconcini","-","61.36%","Captain Crook",176
-"Cerulean Skyport","Intercepting - Living Garden","Aurora Bocconcini","-","10.80%","Twisted Lilly",176
-"Cerulean Skyport","Intercepting - Living Garden","Aurora Bocconcini","-","7.95%","Camofusion",176
-"Cerulean Skyport","Intercepting - Living Garden","Aurora Bocconcini","-","5.68%","Twisted Hotcakes",176
-"Cerulean Skyport","Intercepting - Living Garden","Aurora Bocconcini","-","5.11%","Fungal Spore",176
-"Cerulean Skyport","Intercepting - Living Garden","Aurora Bocconcini","-","4.55%","Thorn",176
-"Cerulean Skyport","Intercepting - Living Garden","Aurora Bocconcini","-","4.55%","Barkshell",176
-"Cerulean Skyport","Intercepting - Fort Rox","Sky Pirate Swiss","-","66.67%","Mining Materials Manager",3
-"Cerulean Skyport","Intercepting - Fort Rox","Sky Pirate Swiss","-","33.33%","Hardworking Hauler",3
-"Cerulean Skyport","Intercepting - Fort Rox","Aurora Bocconcini","-","59.89%","Captain Crook",177
-"Cerulean Skyport","Intercepting - Fort Rox","Aurora Bocconcini","-","7.91%","Reveling Lycanthrope",177
-"Cerulean Skyport","Intercepting - Fort Rox","Aurora Bocconcini","-","7.34%","Werehauler",177
-"Cerulean Skyport","Intercepting - Fort Rox","Aurora Bocconcini","-","6.21%","Wealthy Werewarrior",177
-"Cerulean Skyport","Intercepting - Fort Rox","Aurora Bocconcini","-","6.21%","Alpha Weremouse",177
-"Cerulean Skyport","Intercepting - Fort Rox","Aurora Bocconcini","-","5.08%","Mischievous Wereminer",177
-"Cerulean Skyport","Intercepting - Fort Rox","Aurora Bocconcini","-","3.95%","Wereminer",177
-"Cerulean Skyport","Intercepting - Fort Rox","Aurora Bocconcini","-","3.39%","Night Shift Materials Manager",177
-"Cerulean Skyport","Intercepting - Queso Geyser","Sky Pirate Swiss","-","22.73%","Cork Defender",22
-"Cerulean Skyport","Intercepting - Queso Geyser","Sky Pirate Swiss","-","18.18%","Fuzzy Drake",22
-"Cerulean Skyport","Intercepting - Queso Geyser","Sky Pirate Swiss","-","18.18%","Mild Spicekin",22
-"Cerulean Skyport","Intercepting - Queso Geyser","Sky Pirate Swiss","-","9.09%","Captain Crook",22
-"Cerulean Skyport","Intercepting - Queso Geyser","Sky Pirate Swiss","-","9.09%","Burly Bruiser",22
-"Cerulean Skyport","Intercepting - Queso Geyser","Sky Pirate Swiss","-","9.09%","Steam Sailor",22
-"Cerulean Skyport","Intercepting - Queso Geyser","Sky Pirate Swiss","-","9.09%","Warming Wyvern",22
-"Cerulean Skyport","Intercepting - Queso Geyser","Sky Pirate Swiss","-","4.55%","Smoldersnap",22
-"Cerulean Skyport","Intercepting - Queso Geyser","Sky Raider Romano","-","30.00%","Burly Bruiser",10
-"Cerulean Skyport","Intercepting - Queso Geyser","Sky Raider Romano","-","30.00%","Warming Wyvern",10
-"Cerulean Skyport","Intercepting - Queso Geyser","Sky Raider Romano","-","10.00%","Captain Crook",10
-"Cerulean Skyport","Intercepting - Queso Geyser","Sky Raider Romano","-","10.00%","Cork Defender",10
-"Cerulean Skyport","Intercepting - Queso Geyser","Sky Raider Romano","-","10.00%","Mild Spicekin",10
-"Cerulean Skyport","Intercepting - Queso Geyser","Sky Raider Romano","-","10.00%","Steam Sailor",10
-"Cerulean Skyport","Intercepting - Queso Geyser","Aurora Bocconcini","-","61.84%","Captain Crook",1415
-"Cerulean Skyport","Intercepting - Queso Geyser","Aurora Bocconcini","-","9.54%","Cinderstorm",1415
-"Cerulean Skyport","Intercepting - Queso Geyser","Aurora Bocconcini","-","9.12%","Vaporior",1415
-"Cerulean Skyport","Intercepting - Queso Geyser","Aurora Bocconcini","-","9.05%","Horned Cork Hoarder",1415
-"Cerulean Skyport","Intercepting - Queso Geyser","Aurora Bocconcini","-","8.48%","Ignatia",1415
-"Cerulean Skyport","Intercepting - Queso Geyser","Aurora Bocconcini","-","1.98%","Corky the Collector",1415
-"Cerulean Skyport","Intercepting - Zokor","Sky Raider Romano","-","30.00%","Captain Crook",10
-"Cerulean Skyport","Intercepting - Zokor","Sky Raider Romano","-","20.00%","Tech Golem",10
-"Cerulean Skyport","Intercepting - Zokor","Sky Raider Romano","-","20.00%","RR-8",10
-"Cerulean Skyport","Intercepting - Zokor","Sky Raider Romano","-","20.00%","Ash Golem",10
-"Cerulean Skyport","Intercepting - Zokor","Sky Raider Romano","-","10.00%","Masked Pikeman",10
-"Cerulean Skyport","Intercepting - Zokor","Aurora Bocconcini","-","58.82%","Captain Crook",170
-"Cerulean Skyport","Intercepting - Zokor","Aurora Bocconcini","-","14.71%","Battle Cleric",170
-"Cerulean Skyport","Intercepting - Zokor","Aurora Bocconcini","-","14.12%","Exo-Tech",170
-"Cerulean Skyport","Intercepting - Zokor","Aurora Bocconcini","-","12.35%","Ethereal Guardian",170
-"Cerulean Skyport","Intercepting - Moussu Picchu","Sky Pirate Swiss","-","33.33%","Captain Crook",6
-"Cerulean Skyport","Intercepting - Moussu Picchu","Sky Pirate Swiss","-","33.33%","Cloud Collector",6
-"Cerulean Skyport","Intercepting - Moussu Picchu","Sky Pirate Swiss","-","16.67%","Nightshade Flower Girl",6
-"Cerulean Skyport","Intercepting - Moussu Picchu","Sky Pirate Swiss","-","16.67%","Spore Salesman",6
-"Cerulean Skyport","Intercepting - Moussu Picchu","Sky Raider Romano","-","75.00%","Nightshade Flower Girl",4
-"Cerulean Skyport","Intercepting - Moussu Picchu","Sky Raider Romano","-","25.00%","Cloud Collector",4
-"Cerulean Skyport","Intercepting - Moussu Picchu","Aurora Bocconcini","-","60.32%","Captain Crook",247
-"Cerulean Skyport","Intercepting - Moussu Picchu","Aurora Bocconcini","-","8.91%","Fluttering Flutist",247
-"Cerulean Skyport","Intercepting - Moussu Picchu","Aurora Bocconcini","-","8.91%","Wind Warrior",247
-"Cerulean Skyport","Intercepting - Moussu Picchu","Aurora Bocconcini","-","8.91%","Wind Watcher",247
-"Cerulean Skyport","Intercepting - Moussu Picchu","Aurora Bocconcini","-","7.29%","Charming Chimer",247
-"Cerulean Skyport","Intercepting - Moussu Picchu","Aurora Bocconcini","-","5.67%","Cycloness",247
-"Cerulean Skyport","Intercepting - Floating Islands","Sky Pirate Swiss","-","66.67%","Cutthroat Pirate",12
-"Cerulean Skyport","Intercepting - Floating Islands","Sky Pirate Swiss","-","16.67%","Captain Crook",12
-"Cerulean Skyport","Intercepting - Floating Islands","Sky Pirate Swiss","-","8.33%","Suave Pirate",12
-"Cerulean Skyport","Intercepting - Floating Islands","Sky Pirate Swiss","-","8.33%","Cutthroat Cannoneer",12
-"Cerulean Skyport","Intercepting - Floating Islands","Sky Raider Romano","-","66.67%","Cutthroat Cannoneer",3
-"Cerulean Skyport","Intercepting - Floating Islands","Sky Raider Romano","-","33.33%","Cutthroat Pirate",3
-"Cerulean Skyport","Intercepting - Floating Islands","Aurora Bocconcini","-","59.15%","Captain Crook",328
-"Cerulean Skyport","Intercepting - Floating Islands","Aurora Bocconcini","-","24.39%","Scarlet Revenger",328
-"Cerulean Skyport","Intercepting - Floating Islands","Aurora Bocconcini","-","16.46%","Mairitime Pirate",328
-"Cerulean Skyport","Intercepting - Table of Contents","Sky Pirate Swiss","-","50.00%","Brothers Grimmaus",4
-"Cerulean Skyport","Intercepting - Table of Contents","Sky Pirate Swiss","-","50.00%","Madame d'Ormouse",4
-"Cerulean Skyport","Intercepting - Table of Contents","Sky Raider Romano","-","30.00%","Little Miss Fluffet",10
-"Cerulean Skyport","Intercepting - Table of Contents","Sky Raider Romano","-","30.00%","Madame d'Ormouse",10
-"Cerulean Skyport","Intercepting - Table of Contents","Sky Raider Romano","-","20.00%","Captain Crook",10
-"Cerulean Skyport","Intercepting - Table of Contents","Sky Raider Romano","-","20.00%","Little Bo Squeak",10
-"Cerulean Skyport","Intercepting - Table of Contents","Aurora Bocconcini","-","63.72%","Captain Crook",339
-"Cerulean Skyport","Intercepting - Table of Contents","Aurora Bocconcini","-","13.27%","Fibbocchio",339
-"Cerulean Skyport","Intercepting - Table of Contents","Aurora Bocconcini","-","11.80%","Princess and the Olive",339
-"Cerulean Skyport","Intercepting - Table of Contents","Aurora Bocconcini","-","11.21%","Pinkielina",339
+"Cerulean Skyport","Docked","Brie/Gouda","-","45.77%","Port Pillager",129422
+"Cerulean Skyport","Docked","Brie/Gouda","-","39.48%","Amateur Knife Juggler",129422
+"Cerulean Skyport","Docked","Brie/Gouda","-","14.75%","Treacherous Dock Lurker",129422
+"Cerulean Skyport","Docked","ESB+","-","42.95%","Port Pillager",461
+"Cerulean Skyport","Docked","ESB+","-","37.74%","Amateur Knife Juggler",461
+"Cerulean Skyport","Docked","ESB+","-","19.31%","Treacherous Dock Lurker",461
+"Cerulean Skyport","Docked","SB+","-","50.00%","Treacherous Dock Lurker",17641
+"Cerulean Skyport","Docked","SB+","-","25.01%","Port Pillager",17641
+"Cerulean Skyport","Docked","SB+","-","24.99%","Amateur Knife Juggler",17641
+"Cerulean Skyport","Docked","Sky Pirate Swiss","-","35.38%","Stubby Scrap Scavenger",24892
+"Cerulean Skyport","Docked","Sky Pirate Swiss","-","34.69%","Sly Skulking Scrapper",24892
+"Cerulean Skyport","Docked","Sky Pirate Swiss","-","29.93%","Hefty Hulking Hauler",24892
+"Cerulean Skyport","Docked","Sky Raider Romano","-","35.66%","Sly Skulking Scrapper",2089
+"Cerulean Skyport","Docked","Sky Raider Romano","-","24.70%","Stubby Scrap Scavenger",2089
+"Cerulean Skyport","Docked","Sky Raider Romano","-","24.27%","Hefty Hulking Hauler",2089
+"Cerulean Skyport","Docked","Sky Raider Romano","-","15.37%","Quarrelsome Quartermaster",2089
+"Cerulean Skyport","Docked","Aurora Bocconcini","-","100.00%","Cluttergrin the Commodore of Curiosities",3682
+"Cerulean Skyport","Shipping - Atmo","Sky Pirate Swiss","-","35.69%","Careless Canister Rider",43710
+"Cerulean Skyport","Shipping - Atmo","Sky Pirate Swiss","-","34.39%","Covetous Canister Thief",43710
+"Cerulean Skyport","Shipping - Atmo","Sky Pirate Swiss","-","29.93%","Colossal Canister Collector",43710
+"Cerulean Skyport","Shipping - Atmo","Sky Raider Romano","-","30.43%","Colossal Canister Collector",4085
+"Cerulean Skyport","Shipping - Atmo","Sky Raider Romano","-","28.74%","Covetous Canister Thief",4085
+"Cerulean Skyport","Shipping - Atmo","Sky Raider Romano","-","21.18%","Careless Canister Rider",4085
+"Cerulean Skyport","Shipping - Atmo","Sky Raider Romano","-","19.66%","Quarrelsome Quartermaster",4085
+"Cerulean Skyport","Shipping - Atmo","Aurora Bocconcini","-","100.00%","Slipstream the Virtuoso of Vapours",4927
+"Cerulean Skyport","Shipping - Mining","Sky Pirate Swiss","-","35.83%","Swift Stone Snatcher",51448
+"Cerulean Skyport","Shipping - Mining","Sky Pirate Swiss","-","34.49%","Greedy Stone Grappler",51448
+"Cerulean Skyport","Shipping - Mining","Sky Pirate Swiss","-","29.68%","Boulder and Pebble",51448
+"Cerulean Skyport","Shipping - Mining","Sky Raider Romano","-","29.81%","Greedy Stone Grappler",8812
+"Cerulean Skyport","Shipping - Mining","Sky Raider Romano","-","28.76%","Boulder and Pebble",8812
+"Cerulean Skyport","Shipping - Mining","Sky Raider Romano","-","20.97%","Swift Stone Snatcher",8812
+"Cerulean Skyport","Shipping - Mining","Sky Raider Romano","-","20.46%","Quarrelsome Quartermaster",8812
+"Cerulean Skyport","Shipping - Mining","Aurora Bocconcini","-","100.00%","Craggerclaw the Magnate of Minerals",6112
+"Cerulean Skyport","Shipping - Spice","Sky Pirate Swiss","-","35.46%","Arrogant Aurora Connoisseur",48017
+"Cerulean Skyport","Shipping - Spice","Sky Pirate Swiss","-","35.06%","Acrobatic Aurora Bandit",48017
+"Cerulean Skyport","Shipping - Spice","Sky Pirate Swiss","-","29.47%","Audacious Aurora Embezzler",48017
+"Cerulean Skyport","Shipping - Spice","Sky Raider Romano","-","29.94%","Acrobatic Aurora Bandit",20243
+"Cerulean Skyport","Shipping - Spice","Sky Raider Romano","-","29.59%","Audacious Aurora Embezzler",20243
+"Cerulean Skyport","Shipping - Spice","Sky Raider Romano","-","20.77%","Arrogant Aurora Connoisseur",20243
+"Cerulean Skyport","Shipping - Spice","Sky Raider Romano","-","19.71%","Quarrelsome Quartermaster",20243
+"Cerulean Skyport","Shipping - Spice","Aurora Bocconcini","-","100.00%","Shimmerdread the Sovereign of Spice",28790
+"Cerulean Skyport","Intercepting - Tribal Isles","Aurora Bocconcini","-","61.59%","Captain Crook",2986
+"Cerulean Skyport","Intercepting - Tribal Isles","Aurora Bocconcini","-","13.66%","Pathfinder",2986
+"Cerulean Skyport","Intercepting - Tribal Isles","Aurora Bocconcini","-","13.46%","Wordsmith",2986
+"Cerulean Skyport","Intercepting - Tribal Isles","Aurora Bocconcini","-","11.29%","Taleweaver",2986
+"Cerulean Skyport","Intercepting - Fiery Warpath","Sky Pirate Swiss","-","27.27%","Desert Archer",143
+"Cerulean Skyport","Intercepting - Fiery Warpath","Sky Pirate Swiss","-","20.98%","Vanguard",143
+"Cerulean Skyport","Intercepting - Fiery Warpath","Sky Pirate Swiss","-","20.98%","Desert Soldier",143
+"Cerulean Skyport","Intercepting - Fiery Warpath","Sky Pirate Swiss","-","11.19%","Captain Crook",143
+"Cerulean Skyport","Intercepting - Fiery Warpath","Sky Pirate Swiss","-","9.09%","Sentinel",143
+"Cerulean Skyport","Intercepting - Fiery Warpath","Sky Pirate Swiss","-","6.29%","Flame Archer",143
+"Cerulean Skyport","Intercepting - Fiery Warpath","Sky Pirate Swiss","-","4.20%","Flame Warrior",143
+"Cerulean Skyport","Intercepting - Fiery Warpath","Sky Raider Romano","-","20.69%","Captain Crook",145
+"Cerulean Skyport","Intercepting - Fiery Warpath","Sky Raider Romano","-","20.00%","Flame Archer",145
+"Cerulean Skyport","Intercepting - Fiery Warpath","Sky Raider Romano","-","20.00%","Sentinel",145
+"Cerulean Skyport","Intercepting - Fiery Warpath","Sky Raider Romano","-","13.10%","Flame Warrior",145
+"Cerulean Skyport","Intercepting - Fiery Warpath","Sky Raider Romano","-","8.97%","Desert Archer",145
+"Cerulean Skyport","Intercepting - Fiery Warpath","Sky Raider Romano","-","8.97%","Desert Soldier",145
+"Cerulean Skyport","Intercepting - Fiery Warpath","Sky Raider Romano","-","8.28%","Vanguard",145
+"Cerulean Skyport","Intercepting - Fiery Warpath","Aurora Bocconcini","-","61.07%","Captain Crook",7508
+"Cerulean Skyport","Intercepting - Fiery Warpath","Aurora Bocconcini","-","13.36%","Crimson Watch",7508
+"Cerulean Skyport","Intercepting - Fiery Warpath","Aurora Bocconcini","-","12.81%","Crimson Titan",7508
+"Cerulean Skyport","Intercepting - Fiery Warpath","Aurora Bocconcini","-","12.76%","Crimson Ranger",7508
+"Cerulean Skyport","Intercepting - Living Garden","Sky Pirate Swiss","-","22.73%","Thistle",132
+"Cerulean Skyport","Intercepting - Living Garden","Sky Pirate Swiss","-","18.18%","Bark",132
+"Cerulean Skyport","Intercepting - Living Garden","Sky Pirate Swiss","-","17.42%","Calalilly",132
+"Cerulean Skyport","Intercepting - Living Garden","Sky Pirate Swiss","-","15.15%","Strawberry Hotcakes",132
+"Cerulean Skyport","Intercepting - Living Garden","Sky Pirate Swiss","-","13.64%","Captain Crook",132
+"Cerulean Skyport","Intercepting - Living Garden","Sky Pirate Swiss","-","7.58%","Shroom",132
+"Cerulean Skyport","Intercepting - Living Garden","Sky Pirate Swiss","-","5.30%","Camoflower",132
+"Cerulean Skyport","Intercepting - Living Garden","Aurora Bocconcini","-","60.52%","Captain Crook",3341
+"Cerulean Skyport","Intercepting - Living Garden","Aurora Bocconcini","-","7.45%","Twisted Lilly",3341
+"Cerulean Skyport","Intercepting - Living Garden","Aurora Bocconcini","-","7.36%","Barkshell",3341
+"Cerulean Skyport","Intercepting - Living Garden","Aurora Bocconcini","-","6.55%","Thorn",3341
+"Cerulean Skyport","Intercepting - Living Garden","Aurora Bocconcini","-","6.32%","Camofusion",3341
+"Cerulean Skyport","Intercepting - Living Garden","Aurora Bocconcini","-","6.20%","Twisted Hotcakes",3341
+"Cerulean Skyport","Intercepting - Living Garden","Aurora Bocconcini","-","5.60%","Fungal Spore",3341
+"Cerulean Skyport","Intercepting - Fort Rox","Sky Pirate Swiss","-","31.40%","Hardworking Hauler",121
+"Cerulean Skyport","Intercepting - Fort Rox","Sky Pirate Swiss","-","25.62%","Mischievous Meteorite Miner",121
+"Cerulean Skyport","Intercepting - Fort Rox","Sky Pirate Swiss","-","15.70%","Meteorite Miner",121
+"Cerulean Skyport","Intercepting - Fort Rox","Sky Pirate Swiss","-","10.74%","Mining Materials Manager",121
+"Cerulean Skyport","Intercepting - Fort Rox","Sky Pirate Swiss","-","9.92%","Captain Crook",121
+"Cerulean Skyport","Intercepting - Fort Rox","Sky Pirate Swiss","-","6.61%","Meteorite Snacker",121
+"Cerulean Skyport","Intercepting - Fort Rox","Aurora Bocconcini","-","60.31%","Captain Crook",3071
+"Cerulean Skyport","Intercepting - Fort Rox","Aurora Bocconcini","-","7.55%","Mischievous Wereminer",3071
+"Cerulean Skyport","Intercepting - Fort Rox","Aurora Bocconcini","-","7.16%","Reveling Lycanthrope",3071
+"Cerulean Skyport","Intercepting - Fort Rox","Aurora Bocconcini","-","6.51%","Alpha Weremouse",3071
+"Cerulean Skyport","Intercepting - Fort Rox","Aurora Bocconcini","-","5.80%","Wealthy Werewarrior",3071
+"Cerulean Skyport","Intercepting - Fort Rox","Aurora Bocconcini","-","5.24%","Werehauler",3071
+"Cerulean Skyport","Intercepting - Fort Rox","Aurora Bocconcini","-","4.17%","Night Shift Materials Manager",3071
+"Cerulean Skyport","Intercepting - Fort Rox","Aurora Bocconcini","-","3.26%","Wereminer",3071
+"Cerulean Skyport","Intercepting - Queso Geyser","Sky Pirate Swiss","-","18.58%","Mild Spicekin",113
+"Cerulean Skyport","Intercepting - Queso Geyser","Sky Pirate Swiss","-","16.81%","Cork Defender",113
+"Cerulean Skyport","Intercepting - Queso Geyser","Sky Pirate Swiss","-","14.16%","Fuzzy Drake",113
+"Cerulean Skyport","Intercepting - Queso Geyser","Sky Pirate Swiss","-","14.16%","Steam Sailor",113
+"Cerulean Skyport","Intercepting - Queso Geyser","Sky Pirate Swiss","-","10.62%","Warming Wyvern",113
+"Cerulean Skyport","Intercepting - Queso Geyser","Sky Pirate Swiss","-","8.85%","Sizzle Pup",113
+"Cerulean Skyport","Intercepting - Queso Geyser","Sky Pirate Swiss","-","7.08%","Burly Bruiser",113
+"Cerulean Skyport","Intercepting - Queso Geyser","Sky Pirate Swiss","-","5.31%","Captain Crook",113
+"Cerulean Skyport","Intercepting - Queso Geyser","Sky Pirate Swiss","-","4.42%","Smoldersnap",113
+"Cerulean Skyport","Intercepting - Queso Geyser","Aurora Bocconcini","-","60.60%","Captain Crook",6845
+"Cerulean Skyport","Intercepting - Queso Geyser","Aurora Bocconcini","-","9.77%","Horned Cork Hoarder",6845
+"Cerulean Skyport","Intercepting - Queso Geyser","Aurora Bocconcini","-","9.67%","Vaporior",6845
+"Cerulean Skyport","Intercepting - Queso Geyser","Aurora Bocconcini","-","9.09%","Ignatia",6845
+"Cerulean Skyport","Intercepting - Queso Geyser","Aurora Bocconcini","-","8.94%","Cinderstorm",6845
+"Cerulean Skyport","Intercepting - Queso Geyser","Aurora Bocconcini","-","1.93%","Corky the Collector",6845
+"Cerulean Skyport","Intercepting - Zokor","Sky Pirate Swiss","-","13.45%","RR-8",119
+"Cerulean Skyport","Intercepting - Zokor","Sky Pirate Swiss","-","10.92%","Captain Crook",119
+"Cerulean Skyport","Intercepting - Zokor","Sky Pirate Swiss","-","10.92%","Mystic Guardian",119
+"Cerulean Skyport","Intercepting - Zokor","Sky Pirate Swiss","-","10.92%","Summoning Scholar",119
+"Cerulean Skyport","Intercepting - Zokor","Sky Pirate Swiss","-","10.92%","Sanguinarian",119
+"Cerulean Skyport","Intercepting - Zokor","Sky Pirate Swiss","-","9.24%","Drudge",119
+"Cerulean Skyport","Intercepting - Zokor","Sky Pirate Swiss","-","9.24%","Ash Golem",119
+"Cerulean Skyport","Intercepting - Zokor","Sky Pirate Swiss","-","9.24%","Solemn Soldier",119
+"Cerulean Skyport","Intercepting - Zokor","Sky Pirate Swiss","-","7.56%","Masked Pikeman",119
+"Cerulean Skyport","Intercepting - Zokor","Sky Pirate Swiss","-","7.56%","Tech Golem",119
+"Cerulean Skyport","Intercepting - Zokor","Sky Raider Romano","-","25.00%","Captain Crook",104
+"Cerulean Skyport","Intercepting - Zokor","Sky Raider Romano","-","14.42%","Tech Golem",104
+"Cerulean Skyport","Intercepting - Zokor","Sky Raider Romano","-","13.46%","Solemn Soldier",104
+"Cerulean Skyport","Intercepting - Zokor","Sky Raider Romano","-","10.58%","Mystic Guardian",104
+"Cerulean Skyport","Intercepting - Zokor","Sky Raider Romano","-","7.69%","Ash Golem",104
+"Cerulean Skyport","Intercepting - Zokor","Sky Raider Romano","-","6.73%","RR-8",104
+"Cerulean Skyport","Intercepting - Zokor","Sky Raider Romano","-","5.77%","Masked Pikeman",104
+"Cerulean Skyport","Intercepting - Zokor","Sky Raider Romano","-","5.77%","Summoning Scholar",104
+"Cerulean Skyport","Intercepting - Zokor","Sky Raider Romano","-","5.77%","Sanguinarian",104
+"Cerulean Skyport","Intercepting - Zokor","Sky Raider Romano","-","4.81%","Drudge",104
+"Cerulean Skyport","Intercepting - Zokor","Aurora Bocconcini","-","60.21%","Captain Crook",3368
+"Cerulean Skyport","Intercepting - Zokor","Aurora Bocconcini","-","13.81%","Battle Cleric",3368
+"Cerulean Skyport","Intercepting - Zokor","Aurora Bocconcini","-","13.06%","Ethereal Guardian",3368
+"Cerulean Skyport","Intercepting - Zokor","Aurora Bocconcini","-","12.92%","Exo-Tech",3368
+"Cerulean Skyport","Intercepting - Moussu Picchu","Sky Pirate Swiss","-","18.25%","Spore Salesman",126
+"Cerulean Skyport","Intercepting - Moussu Picchu","Sky Pirate Swiss","-","11.90%","Captain Crook",126
+"Cerulean Skyport","Intercepting - Moussu Picchu","Sky Pirate Swiss","-","11.90%","Cloud Collector",126
+"Cerulean Skyport","Intercepting - Moussu Picchu","Sky Pirate Swiss","-","11.90%","Rainwater Purifier",126
+"Cerulean Skyport","Intercepting - Moussu Picchu","Sky Pirate Swiss","-","10.32%","Windy Farmer",126
+"Cerulean Skyport","Intercepting - Moussu Picchu","Sky Pirate Swiss","-","9.52%","Nightshade Flower Girl",126
+"Cerulean Skyport","Intercepting - Moussu Picchu","Sky Pirate Swiss","-","8.73%","Breeze Borrower",126
+"Cerulean Skyport","Intercepting - Moussu Picchu","Sky Pirate Swiss","-","8.73%","Nightshade Maiden",126
+"Cerulean Skyport","Intercepting - Moussu Picchu","Sky Pirate Swiss","-","8.73%","Homeopathic Apothecary",126
+"Cerulean Skyport","Intercepting - Moussu Picchu","Aurora Bocconcini","-","59.29%","Captain Crook",4181
+"Cerulean Skyport","Intercepting - Moussu Picchu","Aurora Bocconcini","-","8.78%","Fluttering Flutist",4181
+"Cerulean Skyport","Intercepting - Moussu Picchu","Aurora Bocconcini","-","8.56%","Wind Warrior",4181
+"Cerulean Skyport","Intercepting - Moussu Picchu","Aurora Bocconcini","-","8.23%","Charming Chimer",4181
+"Cerulean Skyport","Intercepting - Moussu Picchu","Aurora Bocconcini","-","7.99%","Wind Watcher",4181
+"Cerulean Skyport","Intercepting - Moussu Picchu","Aurora Bocconcini","-","7.15%","Cycloness",4181
+"Cerulean Skyport","Intercepting - Floating Islands","Aurora Bocconcini","-","60.56%","Captain Crook",3821
+"Cerulean Skyport","Intercepting - Floating Islands","Aurora Bocconcini","-","19.89%","Mairitime Pirate",3821
+"Cerulean Skyport","Intercepting - Floating Islands","Aurora Bocconcini","-","19.55%","Scarlet Revenger",3821
+"Cerulean Skyport","Intercepting - Table of Contents","Sky Pirate Swiss","-","25.00%","Madame d'Ormouse",104
+"Cerulean Skyport","Intercepting - Table of Contents","Sky Pirate Swiss","-","24.04%","Hans Cheesetian Squeakersen",104
+"Cerulean Skyport","Intercepting - Table of Contents","Sky Pirate Swiss","-","22.12%","Brothers Grimmaus",104
+"Cerulean Skyport","Intercepting - Table of Contents","Sky Pirate Swiss","-","14.42%","Captain Crook",104
+"Cerulean Skyport","Intercepting - Table of Contents","Sky Pirate Swiss","-","6.73%","Little Miss Fluffet",104
+"Cerulean Skyport","Intercepting - Table of Contents","Sky Pirate Swiss","-","4.81%","Little Bo Squeak",104
+"Cerulean Skyport","Intercepting - Table of Contents","Sky Pirate Swiss","-","2.88%","Humphrey Dumphrey",104
+"Cerulean Skyport","Intercepting - Table of Contents","Aurora Bocconcini","-","62.54%","Captain Crook",3350
+"Cerulean Skyport","Intercepting - Table of Contents","Aurora Bocconcini","-","13.55%","Fibbocchio",3350
+"Cerulean Skyport","Intercepting - Table of Contents","Aurora Bocconcini","-","12.45%","Princess and the Olive",3350
+"Cerulean Skyport","Intercepting - Table of Contents","Aurora Bocconcini","-","11.46%","Pinkielina",3350
